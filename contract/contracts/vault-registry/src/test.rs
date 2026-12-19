@@ -11631,3 +11631,4 @@ include!("test/top_tags.rs");
 include!("test/metadata_pointers.rs");
 include!("test/multi_asset_allowlist.rs");
 include!("test/claimable_balances.rs");
+include!("test/reentrancy_guard.rs");
