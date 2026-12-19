@@ -11632,3 +11632,4 @@ include!("test/metadata_pointers.rs");
 include!("test/multi_asset_allowlist.rs");
 include!("test/claimable_balances.rs");
 include!("test/reentrancy_guard.rs");
+include!("test/batch_ttl_entrypoints.rs");
