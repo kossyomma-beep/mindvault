@@ -11630,3 +11630,4 @@ include!("test/scheduled_pause.rs");
 include!("test/top_tags.rs");
 include!("test/metadata_pointers.rs");
 include!("test/multi_asset_allowlist.rs");
+include!("test/claimable_balances.rs");
